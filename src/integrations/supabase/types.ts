@@ -160,6 +160,66 @@ export type Database = {
           },
         ]
       }
+      subject_recovery_actions: {
+        Row: {
+          created_at: string
+          id: string
+          issue_type: string
+          notes: string | null
+          retest_date: string | null
+          revision_action: string
+          status: string
+          subject_id: string
+          test_series_id: string | null
+          topic: string | null
+          updated_at: string
+          user_id: string
+        }
+        Insert: {
+          created_at?: string
+          id?: string
+          issue_type?: string
+          notes?: string | null
+          retest_date?: string | null
+          revision_action: string
+          status?: string
+          subject_id: string
+          test_series_id?: string | null
+          topic?: string | null
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          issue_type?: string
+          notes?: string | null
+          retest_date?: string | null
+          revision_action?: string
+          status?: string
+          subject_id?: string
+          test_series_id?: string | null
+          topic?: string | null
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "subject_recovery_actions_subject_id_fkey"
+            columns: ["subject_id"]
+            isOneToOne: false
+            referencedRelation: "subjects"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "subject_recovery_actions_test_series_id_fkey"
+            columns: ["test_series_id"]
+            isOneToOne: false
+            referencedRelation: "test_series"
+            referencedColumns: ["id"]
+          },
+        ]
+      }
       subjects: {
         Row: {
           course_id: string

@@ -1,2 +1,5 @@
 - [x] Track successful topic, subject, and course completions for analytics.
 - [x] Improve Progress Sheet contrast, keyboard navigation, and screen-reader labels across themes.
+- [ ] Add subject readiness, weighted syllabus-versus-test comparisons, high-weightage unfinished topics, and aggregate pass margins to Reports.
+- [ ] Add subject score trajectories and a persistent weak-area recovery action tracker.
+- [ ] Validate pass calculations, build output, and the Subject Metrics view.

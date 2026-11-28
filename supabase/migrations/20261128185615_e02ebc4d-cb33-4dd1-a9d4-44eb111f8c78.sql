@@ -1,0 +1,2 @@
+CREATE INDEX subject_recovery_actions_subject_id_idx ON public.subject_recovery_actions (subject_id);
+CREATE INDEX subject_recovery_actions_test_series_id_idx ON public.subject_recovery_actions (test_series_id);
