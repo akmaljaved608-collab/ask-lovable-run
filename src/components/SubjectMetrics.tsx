@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState, type ReactNode } from "react";
 import { format, isBefore, startOfDay } from "date-fns";
 import {
   AlertTriangle,
@@ -838,7 +838,7 @@ interface MetricSummaryProps {
   title: string;
   value: number;
   caption: string;
-  icon: React.ReactNode;
+  icon: ReactNode;
   tone?: "primary" | "destructive";
 }
 

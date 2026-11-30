@@ -13,6 +13,7 @@ import { format, startOfWeek, startOfMonth, subWeeks, subMonths, startOfDay, sub
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, BarChart, Bar } from "recharts";
 import { getAchievementsForExport } from "@/components/StreakAchievements";
 import { getCalendarDataForExport } from "@/components/ProgressCalendar";
+import { SubjectMetrics } from "@/components/SubjectMetrics";
 
 interface ProgressData {
   date: string;
@@ -525,6 +526,7 @@ export default function Reports() {
             <TabsTrigger value="progress">Progress Trends</TabsTrigger>
             <TabsTrigger value="courses">Course Analysis</TabsTrigger>
             <TabsTrigger value="tests">Test Progress</TabsTrigger>
+            <TabsTrigger value="subject-metrics">Subject Metrics</TabsTrigger>
           </TabsList>
 
           <TabsContent value="progress" className="space-y-6">
@@ -726,6 +728,10 @@ export default function Reports() {
                 </CardContent>
               </Card>
             </div>
+          </TabsContent>
+
+          <TabsContent value="subject-metrics" className="space-y-6">
+            <SubjectMetrics />
           </TabsContent>
         </Tabs>
       </div>
