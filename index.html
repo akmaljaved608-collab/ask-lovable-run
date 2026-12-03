@@ -3,27 +3,56 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Course Tracker - Intelligent Learning Management</title>
-    <meta name="description" content="Transform your learning journey with intelligent progress tracking, comprehensive syllabus management, and detailed analytics. For school, college and professional course pursuer.">
+    <title>Course Tracker — Subject Progress &amp; Test Analytics</title>
+    <meta name="description" content="Track subject progress, weighted syllabi, course completions and test analytics in one workspace." />
     <meta name="author" content="Course Tracker" />
     <meta name="keywords" content="course management, learning tracker, education, syllabus, progress tracking, study analytics">
 
-    <meta property="og:title" content="Course Tracker - Intelligent Learning Management" />
-    <meta property="og:description" content="Transform your learning journey with intelligent progress tracking, comprehensive syllabus management, and detailed analytics." />
-    <meta property="og:type" content="website" />
-    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    <link rel="canonical" href="https://coursetracker.lovable.app/" />
+    <meta name="theme-color" content="#F7FBFD" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/course-tracker-icon-32.png" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/course-tracker-icon-192.png" />
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:site" content="@lovable_dev" />
-    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+    <meta property="og:title" content="Course Tracker — Subject Progress &amp; Test Analytics" />
+    <meta property="og:description" content="Track subject progress, weighted syllabi, course completions and test analytics in one workspace." />
+    <meta property="og:url" content="https://coursetracker.lovable.app/" />
+    <meta property="og:type" content="website" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Course Tracker — Subject Progress &amp; Test Analytics" />
+    <meta name="twitter:description" content="Track subject progress, weighted syllabi, course completions and test analytics in one workspace." />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Course Tracker",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web",
+        "description": "Track subject progress, weighted syllabi, course completions and test analytics in one workspace.",
+        "url": "https://coursetracker.lovable.app/"
+      }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet" />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:ital,wght@0,300..700;1,300..700&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:ital,wght@0,300..700;1,300..700&display=swap" rel="stylesheet" /></noscript>
   </head>
 
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <main>
+        <h1>Course Tracker — Intelligent Learning Management</h1>
+        <p>Plan your learning, track weighted syllabus progress, and understand course and test performance in one place.</p>
+        <ul>
+          <li>Track subject and syllabus completion by topic weightage.</li>
+          <li>Review test scores against subject and aggregate pass marks.</li>
+          <li>See course progress, study trends, and reports.</li>
+        </ul>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

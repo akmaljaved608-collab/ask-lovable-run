@@ -3,3 +3,4 @@
 - [x] Add subject readiness, weighted syllabus-versus-test comparisons, high-weightage unfinished topics, and aggregate pass margins to Reports.
 - [x] Add subject score trajectories and a persistent weak-area recovery action tracker.
 - [x] Validate pass calculations and build output; authenticated end-to-end checks remain blocked because the user-managed Supabase project cannot mint a preview session.
+- [x] Improve public SEO metadata, crawlability, sitemap, and mobile install details; omit social profile links and Apple touch icon.

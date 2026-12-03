@@ -1,0 +1,22 @@
+{
+  "name": "Course Tracker",
+  "short_name": "Course Tracker",
+  "description": "Track subject progress, weighted syllabi, course completions and test analytics.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7FBFD",
+  "theme_color": "#F7FBFD",
+  "icons": [
+    {
+      "src": "/course-tracker-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/course-tracker-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
